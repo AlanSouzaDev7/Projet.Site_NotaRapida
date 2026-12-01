@@ -10,6 +10,6 @@
     "publicar:cloudflare": "npm ci --ignore-scripts && npm test && node scripts/versionar.js site/index.html --commit-do-build"
   },
   "devDependencies": {
-    "fast-check": "4.10.2"
+    "fast-check": "4.11.0"
   }
 }
